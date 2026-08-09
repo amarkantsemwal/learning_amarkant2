@@ -21,7 +21,7 @@ namespace WebApplication1.Controllers
 
         public ActionResult Contact()
         {
-            return Content("This is the contact page.");
+            return Content("This is the contact page changes by dev1.");
         }
     }
 }
